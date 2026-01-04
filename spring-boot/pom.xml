@@ -55,7 +55,7 @@
 		<dependency>
 			<groupId>org.hibernate.orm</groupId>
 			<artifactId>hibernate-core</artifactId>
-			<version>6.0.1.Final</version>
+			<version>6.6.39.Final</version>
 		</dependency>
 		<dependency>
 			<groupId>org.postgresql</groupId>
